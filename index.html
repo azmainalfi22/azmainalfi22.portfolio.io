@@ -205,6 +205,12 @@
       display:flex; align-items:center; justify-content:space-between; gap:16px;
       margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid var(--line);
     }
+    .award{ margin:0 0 30px; padding:20px; background:var(--card); border:1px solid var(--line);
+      border-radius:10px; display:grid; grid-template-columns:1.6fr 1fr; gap:18px; align-items:center; }
+    .award img{ width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:6px; }
+    .award-cap{ grid-column:1 / -1; font-size:.84rem; color:var(--ink-3); margin:0; }
+    .award-cap b{ color:var(--accent); font-weight:600; }
+    @media (max-width:720px){ .award{ grid-template-columns:1fr; } }
     .card-cat{
       font-family:var(--mono); font-size:.62rem; text-transform:uppercase;
       letter-spacing:.16em; color:var(--accent);
@@ -494,6 +500,14 @@
       <h2 class="sec-title">Papers</h2>
       <p class="sec-sub">Two papers accepted at the IEEE Conference on Engineering Informatics 2026, held at Swinburne University of Technology, Melbourne, on 5 and 6 November 2026. The surface EMG paper won <b>Best Conference Paper, First Place</b>. Full manuscripts available on request.</p>
     </div>
+
+    <figure class="award rv">
+      <img src="./icei2026-certificate.jpg" width="1290" height="861" loading="lazy" decoding="async"
+           alt="Best Conference Paper Award, First Place, IEEE Conference on Engineering Informatics 2026, for What Changes and What Survives Across Days in Surface EMG Decoding by Maria Kabir and Mohammad Azmain Hossain Alfi">
+      <img src="./icei2026-ceremony.jpg" width="1280" height="1961" loading="lazy" decoding="async"
+           alt="The framed award in the conference hall at Swinburne University of Technology">
+      <figcaption class="award-cap"><b>Best Conference Paper Award, First Place</b> · IEEE Conference on Engineering Informatics 2026, Swinburne University of Technology, Melbourne, 5 and 6 November 2026. Presented by Maria Kabir, who led the work.</figcaption>
+    </figure>
 
     <div class="grid-2">
 
